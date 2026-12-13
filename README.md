@@ -1,6 +1,6 @@
 ## Hi, I'm Giorgio Taramanni
 
-MSc Data Science student at Sapienza University of Rome (graduating March 2027), with a BSc in Statistics, Economics and Finance.
+MSc Data Science student at Sapienza University of Rome, with a BSc in Statistics, Economics and Finance.
 
 - **Thesis:** interpretability of large language models, analysing chain-of-thought reasoning with the Jacobian lens (J-lens)
 - **Interests:** machine learning, deep learning for medical imaging, network medicine, causal inference
